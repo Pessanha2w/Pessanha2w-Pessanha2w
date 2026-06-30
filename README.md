@@ -64,4 +64,4 @@ Eles vão aparecer aqui automaticamente como cards.
 
 ---
 
-<p align="center"><i>Esse perfil está em constante evolução, assim como meus estudos 🚀</i></p>
+<p align="center"><i>Esse perfil está em constante evolução, assim como meus estudos</i></p>
